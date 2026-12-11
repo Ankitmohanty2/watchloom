@@ -3,38 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Keep your movies, series, and anime together. Discover what to watch next, save titles to your library, and track your progress with Watchloom."
-    />
+    <meta name="description" content="Keep your movies, series, and anime together. Discover what to watch next, save titles to your library, and track your progress with Watchloom." />
     <meta name="application-name" content="Watchloom" />
+    <meta name="robots" content="index, follow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="format-detection" content="telephone=no" />
     <meta name="theme-color" content="#c8f135" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0b0d09" media="(prefers-color-scheme: dark)" />
     <link rel="canonical" href="__SITE_URL__/" />
 
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
     <meta property="og:site_name" content="Watchloom" />
     <meta property="og:title" content="Watchloom — Track your entertainment" />
-    <meta
-      property="og:description"
-      content="Discover movies, series, and anime. Save titles to your library and track progress in one place."
-    />
+    <meta property="og:description" content="Discover movies, series, and anime. Save titles to your library and track progress in one place." />
     <meta property="og:url" content="__SITE_URL__/" />
     <meta property="og:image" content="__SITE_URL__/images/watchloom-logo-256.png" />
 
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Watchloom — Track your entertainment" />
-    <meta
-      name="twitter:description"
-      content="Discover movies, series, and anime. Save titles to your library and track progress in one place."
-    />
+    <meta name="twitter:description" content="Discover movies, series, and anime. Save titles to your library and track progress in one place." />
     <meta name="twitter:image" content="__SITE_URL__/images/watchloom-logo-256.png" />
 
     <title>Watchloom — Track your entertainment</title>
 
-    <link rel="icon" type="image/png" sizes="256x256" href="/images/watchloom-logo-256.png" />
-    <link rel="shortcut icon" type="image/png" href="/images/watchloom-logo-256.png" />
-    <link rel="apple-touch-icon" href="/images/watchloom-logo-256.png" />
+    <link rel="icon" type="image/png" sizes="256x256" href="__SITE_URL__/images/watchloom-logo-256.png" />
+    <link rel="shortcut icon" type="image/png" href="__SITE_URL__/images/watchloom-logo-256.png" />
+    <link rel="apple-touch-icon" href="__SITE_URL__/images/watchloom-logo-256.png" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <script type="application/ld+json">
       {
@@ -42,7 +38,12 @@
         "@type": "WebSite",
         "name": "Watchloom",
         "url": "__SITE_URL__/",
-        "description": "Discover and track movies, TV series, and anime in one library."
+        "description": "Discover and track movies, TV series, and anime in one library.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Watchloom",
+          "url": "__SITE_URL__/"
+        }
       }
     </script>
 
@@ -70,29 +71,82 @@
       })()
     </script>
 
+    <style>
+      .static-bootstrap {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 3rem;
+        font-family: Inter, system-ui, sans-serif;
+        line-height: 1.6;
+        color: #1a1f16;
+      }
+      .static-bootstrap h1 {
+        margin: 0 0 0.75rem;
+        font-size: clamp(1.75rem, 4vw, 2.25rem);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+      .static-bootstrap p {
+        margin: 0 0 1.25rem;
+        color: #4f5749;
+      }
+      .static-bootstrap nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.65rem 1rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .static-bootstrap a {
+        color: #3d5c00;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .static-bootstrap a:hover {
+        text-decoration: underline;
+      }
+      html.dark .static-bootstrap {
+        color: #e8eee3;
+      }
+      html.dark .static-bootstrap p {
+        color: #aeb6a8;
+      }
+      html.dark .static-bootstrap a {
+        color: #d4f070;
+      }
+    </style>
+
     <link rel="preconnect" href="__SITE_URL__" crossorigin />
     <link rel="preconnect" href="https://image.tmdb.org" />
     <link rel="dns-prefetch" href="https://s4.anilist.co" />
-
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
   </head>
   <body>
-  <div id="root"></div>
-  <noscript>
-    <main style="max-width: 40rem; margin: 2rem auto; padding: 0 1.25rem; font-family: system-ui, sans-serif; line-height: 1.6;">
-      <h1 style="font-size: 1.75rem; margin-bottom: 0.5rem;">Watchloom</h1>
-      <p>
-        Watchloom needs JavaScript to run. Turn it on, then open
-        <a href="__SITE_URL__/">__SITE_URL__/</a>
-        again to browse movies, series, and anime.
-      </p>
-    </main>
-  </noscript>
-  <script type="module" src="/src/main.tsx"></script>
-</body>
+    <div id="root">
+      <main id="static-bootstrap" class="static-bootstrap">
+        <h1>Watchloom</h1>
+        <p>Discover movies, TV series, and anime. Save titles to your library and track what you watch.</p>
+        <nav aria-label="Site sections">
+          <ul>
+            <li><a href="/discover">Discover</a></li>
+            <li><a href="/movies">Movies</a></li>
+            <li><a href="/series">TV series</a></li>
+            <li><a href="/anime">Anime</a></li>
+            <li><a href="/signup">Create account</a></li>
+          </ul>
+        </nav>
+      </main>
+    </div>
+    <noscript>
+      <div class="static-bootstrap">
+        <h1>Watchloom</h1>
+        <p>JavaScript is required for the full app. Enable it and reload this page to use your library and search.</p>
+        <p><a href="/discover">Browse discover</a></p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>

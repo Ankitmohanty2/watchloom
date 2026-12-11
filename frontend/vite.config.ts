@@ -15,7 +15,13 @@ export default defineConfig(({ mode }) => {
     {
       name: 'html-site-metadata',
       transformIndexHtml(html) {
-        return html.replaceAll(siteUrlPlaceholder, siteUrl)
+        let output = html.replaceAll(siteUrlPlaceholder, siteUrl)
+        if (mode === 'vercel' || mode === 'production') {
+          output = output
+            .replace(/\shref="\/assets\//g, ` href="${siteUrl}/assets/`)
+            .replace(/\ssrc="\/assets\//g, ` src="${siteUrl}/assets/`)
+        }
+        return output
       },
     },
   ],

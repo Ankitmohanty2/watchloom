@@ -1,0 +1,16 @@
+{
+  "name": "Watchloom",
+  "short_name": "Watchloom",
+  "description": "Discover and track movies, TV series, and anime in one library.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6ef",
+  "theme_color": "#c8f135",
+  "icons": [
+    {
+      "src": "/images/watchloom-logo-256.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
