@@ -2,12 +2,50 @@
 <html lang="en" class="light" data-theme="light">
   <head>
     <meta charset="UTF-8" />
-    <meta name="description" content="Keep your movies, series, and anime together. Discover what to watch next, save titles to your library, and track your progress with Watchloom." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Keep your movies, series, and anime together. Discover what to watch next, save titles to your library, and track your progress with Watchloom."
+    />
+    <meta name="application-name" content="Watchloom" />
+    <meta name="theme-color" content="#c8f135" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0d09" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="__SITE_URL__/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Watchloom" />
+    <meta property="og:title" content="Watchloom — Track your entertainment" />
+    <meta
+      property="og:description"
+      content="Discover movies, series, and anime. Save titles to your library and track progress in one place."
+    />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:image" content="__SITE_URL__/images/watchloom-logo-256.png" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Watchloom — Track your entertainment" />
+    <meta
+      name="twitter:description"
+      content="Discover movies, series, and anime. Save titles to your library and track progress in one place."
+    />
+    <meta name="twitter:image" content="__SITE_URL__/images/watchloom-logo-256.png" />
+
+    <title>Watchloom — Track your entertainment</title>
+
     <link rel="icon" type="image/png" sizes="256x256" href="/images/watchloom-logo-256.png" />
     <link rel="shortcut icon" type="image/png" href="/images/watchloom-logo-256.png" />
     <link rel="apple-touch-icon" href="/images/watchloom-logo-256.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Watchloom - Track Your Entertainment</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Watchloom",
+        "url": "__SITE_URL__/",
+        "description": "Discover and track movies, TV series, and anime in one library."
+      }
+    </script>
+
     <script>
       (() => {
         // Keep this default in sync with DEFAULT_THEME in src/store/themeStore.ts.
@@ -31,19 +69,30 @@
         document.documentElement.style.colorScheme = theme
       })()
     </script>
-    
-    <!-- Open connections early to the API and artwork hosts used on first paint. -->
-    <link rel="preconnect" href="https://watchloom.onrender.com" crossorigin>
-    <link rel="preconnect" href="https://image.tmdb.org">
-    <link rel="dns-prefetch" href="https://s4.anilist.co">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="__SITE_URL__" crossorigin />
+    <link rel="preconnect" href="https://image.tmdb.org" />
+    <link rel="dns-prefetch" href="https://s4.anilist.co" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <div id="root"></div>
+  <noscript>
+    <main style="max-width: 40rem; margin: 2rem auto; padding: 0 1.25rem; font-family: system-ui, sans-serif; line-height: 1.6;">
+      <h1 style="font-size: 1.75rem; margin-bottom: 0.5rem;">Watchloom</h1>
+      <p>
+        Watchloom needs JavaScript to run. Turn it on, then open
+        <a href="__SITE_URL__/">__SITE_URL__/</a>
+        again to browse movies, series, and anime.
+      </p>
+    </main>
+  </noscript>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
 </html>
